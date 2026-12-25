@@ -1,11 +1,16 @@
 # 🚀 Dahype · AI/ML Intern Task
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-From%20Scratch-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF%20%26%20Ridge-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neal-kauntia/Dahype_AI_ML_intern_task/blob/main/Dahype_Intern_Task_Neal_Kauntia.ipynb)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-SciPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF%20%26%20Ridge-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-**👤 Author:** Neal Kauntia\
-**📓 Main Notebook:** `Dahype_Intern_Task_Neal_Kauntia.ipynb`
+**👤 Author:** Neal Kauntia  
+**📓 Main Notebook:** [`Dahype_Intern_Task_Neal_Kauntia.ipynb`](https://github.com/neal-kauntia/Dahype_AI_ML_intern_task/blob/main/Dahype_Intern_Task_Neal_Kauntia.ipynb)
 
-> \[!NOTE\] Everything is packaged into a **single, self-contained, fully seeded (`SEED = 42`) Jupyter notebook** that automatically downloads the dataset and runs top-to-bottom in \~3–4 minutes on a standard CPU or free Google Colab runtime—no GPU or external recommendation libraries required.
+> [!NOTE]
+> Everything is packaged into a **single, self-contained, fully seeded (`SEED = 42`) Jupyter notebook** that automatically downloads the dataset and runs top-to-bottom in ~3–4 minutes on a standard CPU or free Google Colab runtime—no GPU or external recommendation libraries required. Click the **Open in Colab** badge above to run it immediately.
 
 ---
 
@@ -64,7 +69,8 @@ MovieLens ml-latest-small (610 users · 9,724 spheres · 100,836 binary joins)
 | ⚡ EASE *(Woodbury)* | 0.0679 | 0.1144 | 0.5377 | 0.1259 | 0.0672 | 2.4651 | 1.43× |
 | **🏆 Hybrid (`EASE + Content + Pop`)** | **0.0714** | **0.1182** | **0.5656** | **0.1295** | **0.0612** | **2.4175** | **1.47×** |
 
-> \[!TIP\] **Why Coverage Matters:** Popularity only ever recommends `~1.0%` of the catalog (\~100 spheres), whereas `EASE` (`6.7%`) and `Hybrid` (`6.1%`) surface a **6× wider slice** of communities while lifting `NDCG@10` by **+47%**.
+> [!TIP]
+> **Why Coverage Matters:** Popularity only ever recommends `~1.0%` of the catalog (~100 spheres), whereas `EASE` (`6.7%`) and `Hybrid` (`6.1%`) surface a **6× wider slice** of communities while lifting `NDCG@10` by **+47%**.
 
 ---
 
@@ -84,19 +90,25 @@ MovieLens ml-latest-small (610 users · 9,724 spheres · 100,836 binary joins)
 
 ## 🛠️ How to Run
 
-### ☁️ Option 1: Google Colab (Recommended)
+### ☁️ Option 1: One-Click Google Colab (Recommended)
 
-1. Open [Google Colab](https://colab.research.google.com/) and upload `Dahype_Intern_Task_Neal_Kauntia.ipynb`.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neal-kauntia/Dahype_AI_ML_intern_task/blob/main/Dahype_Intern_Task_Neal_Kauntia.ipynb)
+
+1. Click the **Open in Colab** badge above to launch the notebook directly from GitHub.
 2. Click **Runtime → Run all**.
 3. The notebook automatically downloads and extracts `ml-latest-small` and reproduces all tables and charts.
 
 ### 💻 Option 2: Local Environment
 
 ```bash
-# 1. Install dependencies
+# 1. Clone the repository
+git clone https://github.com/neal-kauntia/Dahype_AI_ML_intern_task.git
+cd Dahype_AI_ML_intern_task
+
+# 2. Install dependencies
 pip install numpy pandas scipy scikit-learn matplotlib jupyter
 
-# 2. Launch Jupyter Notebook
+# 3. Launch Jupyter Notebook
 jupyter notebook Dahype_Intern_Task_Neal_Kauntia.ipynb
 ```
 
