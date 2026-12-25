@@ -1,6 +1,6 @@
 # 🚀 Dahype · AI/ML Intern Task
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-From%20Scratch-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF%20%26%20Ridge-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Runtime](https://img.shields.io/badge/Runtime-~3--4%20mins%20\(CPU\)-2ea44f?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-From%20Scratch-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF%20%26%20Ridge-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) 
 
 **👤 Author:** Neal Kauntia\
 **📓 Main Notebook:** `Dahype_Intern_Task_Neal_Kauntia.ipynb`
